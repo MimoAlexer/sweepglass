@@ -1,0 +1,2 @@
+frame,start_sample,time_s,valid_samples,max_lag,lag_samples,lag_ms,correlation,runner_up_abs
+0,0,0.016,503,32,0,0,1,0.43621399176954745

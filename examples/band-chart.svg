@@ -1,0 +1,215 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="780" viewBox="0 0 1440 780" role="img" aria-labelledby="title description">
+<title id="title">Power by frequency band</title>
+<desc id="description">Teal bars show mean power and gold lines show the strongest frame in each band. The horizontal axis uses logarithmic band centers with DC separate. mono. Samples [0, 102400).</desc>
+<rect width="1440" height="780" fill="#f6f8fa"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="125.0000" y="53.0000" text-anchor="start" font-size="32" fill="#12273b" font-weight="bold">Power by frequency band</text>
+<text x="1277.0000" y="50.0000" text-anchor="end" font-size="17" fill="#07685e" font-weight="bold">SWEEPGLASS</text>
+<text x="125.0000" y="89.0000" text-anchor="start" font-size="17" fill="#42566a">16000 Hz   /   16-bit PCM   /   mono</text>
+<text x="1277.0000" y="89.0000" text-anchor="end" font-size="17" fill="#42566a">Hann 1024   /   FFT 1024   /   Hop 80   /   1268 frames</text>
+<rect x="125" y="168" width="1152" height="468" fill="#0f2639"/>
+<path d="M125.0000 168.0000 L1277.0000 168.0000" fill="none" stroke="#d3ebf7" stroke-opacity="0.1800"/>
+<text x="109.0000" y="174.0000" text-anchor="end" font-size="16" fill="#42566a">0</text>
+<path d="M125.0000 246.0000 L1277.0000 246.0000" fill="none" stroke="#d3ebf7" stroke-opacity="0.1800"/>
+<text x="109.0000" y="252.0000" text-anchor="end" font-size="16" fill="#42566a">-10</text>
+<path d="M125.0000 324.0000 L1277.0000 324.0000" fill="none" stroke="#d3ebf7" stroke-opacity="0.1800"/>
+<text x="109.0000" y="330.0000" text-anchor="end" font-size="16" fill="#42566a">-20</text>
+<path d="M125.0000 402.0000 L1277.0000 402.0000" fill="none" stroke="#d3ebf7" stroke-opacity="0.1800"/>
+<text x="109.0000" y="408.0000" text-anchor="end" font-size="16" fill="#42566a">-30</text>
+<path d="M125.0000 480.0000 L1277.0000 480.0000" fill="none" stroke="#d3ebf7" stroke-opacity="0.1800"/>
+<text x="109.0000" y="486.0000" text-anchor="end" font-size="16" fill="#42566a">-40</text>
+<path d="M125.0000 558.0000 L1277.0000 558.0000" fill="none" stroke="#d3ebf7" stroke-opacity="0.1800"/>
+<text x="109.0000" y="564.0000" text-anchor="end" font-size="16" fill="#42566a">-50</text>
+<path d="M125.0000 636.0000 L1277.0000 636.0000" fill="none" stroke="#d3ebf7" stroke-opacity="0.1800"/>
+<text x="109.0000" y="642.0000" text-anchor="end" font-size="16" fill="#42566a">-60</text>
+<text x="125.0000" y="148.0000" text-anchor="start" font-size="16" fill="#12273b" font-weight="bold">Band power (dBFS)</text>
+<rect x="858" y="135" width="24" height="13" rx="2" fill="#27b5a5"/>
+<path d="M1038 142h24" stroke="#dc8d1e" stroke-width="4"/>
+<text x="893.0000" y="148.0000" text-anchor="start" font-size="16" fill="#42566a">Average</text>
+<text x="1073.0000" y="148.0000" text-anchor="start" font-size="16" fill="#42566a">Strongest frame</text>
+<g id="bands" data-divisions="6" data-floor-db="-60" data-ceiling-db="0" data-frames="1268">
+<path d="M149.0000 168.0000 L149.0000 636.0000" fill="none" stroke="#d3ebf7" stroke-opacity="0.0900"/>
+<path d="M149.0000 636.0000 L149.0000 644.0000" fill="none" stroke="#42566a" stroke-opacity="1.0000"/>
+<text x="149.0000" y="669.0000" text-anchor="middle" font-size="16" fill="#42566a">500</text>
+<g class="band" data-index="-6" data-center-hz="500" data-first-bin="32" data-last-bin="33" data-mean-power="1.778840522404101e-11" data-max-power="2.6315405368929034e-09" data-max-frame="204" data-max-time-s="1.052">
+<title>500 Hz | bins 32 to 33 | mean -107.50 dBFS | max -85.80 dBFS | frame 204 at 1.052 s</title>
+<rect x="131.7200" y="168" width="34.5600" height="468" fill="#ffffff" fill-opacity="0"/>
+<rect class="mean" x="131.7200" y="636.0000" width="34.5600" height="0.0000" fill="#4ccebe"/>
+</g>
+<g class="band" data-index="-5" data-center-hz="561.2310241546865" data-first-bin="34" data-last-bin="38" data-mean-power="1.0854516166888488e-08" data-max-power="2.58150361860752e-06" data-max-frame="205" data-max-time-s="1.057">
+<title>561.2 Hz | bins 34 to 38 | mean -79.64 dBFS | max -55.88 dBFS | frame 205 at 1.057 s</title>
+<rect x="179.7200" y="168" width="34.5600" height="468" fill="#ffffff" fill-opacity="0"/>
+<rect class="mean" x="179.7200" y="636.0000" width="34.5600" height="0.0000" fill="#4ccebe"/>
+<line class="maximum" x1="179.7200" x2="214.2800" y1="603.8739" y2="603.8739" stroke="#ffca7a" stroke-width="3.2"/>
+</g>
+<path d="M245.0000 168.0000 L245.0000 636.0000" fill="none" stroke="#d3ebf7" stroke-opacity="0.0900"/>
+<path d="M245.0000 636.0000 L245.0000 644.0000" fill="none" stroke="#42566a" stroke-opacity="1.0000"/>
+<text x="245.0000" y="669.0000" text-anchor="middle" font-size="16" fill="#42566a">630</text>
+<g class="band" data-index="-4" data-center-hz="629.9605249474366" data-first-bin="39" data-last-bin="42" data-mean-power="3.6167559495106592e-06" data-max-power="0.0008450366842210271" data-max-frame="208" data-max-time-s="1.072">
+<title>630 Hz | bins 39 to 42 | mean -54.42 dBFS | max -30.73 dBFS | frame 208 at 1.072 s</title>
+<rect x="227.7200" y="168" width="34.5600" height="468" fill="#ffffff" fill-opacity="0"/>
+<rect class="mean" x="227.7200" y="592.4511" width="34.5600" height="43.5489" fill="#4ccebe"/>
+<line class="maximum" x1="227.7200" x2="262.2800" y1="407.7037" y2="407.7037" stroke="#ffca7a" stroke-width="3.2"/>
+</g>
+<g class="band" data-index="-3" data-center-hz="707.1067811865476" data-first-bin="43" data-last-bin="47" data-mean-power="0.0030688851433589653" data-max-power="0.02454731964883636" data-max-frame="213" data-max-time-s="1.097">
+<title>707.1 Hz | bins 43 to 47 | mean -25.13 dBFS | max -16.10 dBFS | frame 213 at 1.097 s</title>
+<rect x="275.7200" y="168" width="34.5600" height="468" fill="#ffffff" fill-opacity="0"/>
+<rect class="mean" x="275.7200" y="364.0155" width="34.5600" height="271.9845" fill="#4ccebe"/>
+<line class="maximum" x1="275.7200" x2="310.2800" y1="293.5797" y2="293.5797" stroke="#ffca7a" stroke-width="3.2"/>
+</g>
+<path d="M341.0000 168.0000 L341.0000 636.0000" fill="none" stroke="#d3ebf7" stroke-opacity="0.0900"/>
+<path d="M341.0000 636.0000 L341.0000 644.0000" fill="none" stroke="#42566a" stroke-opacity="1.0000"/>
+<text x="341.0000" y="669.0000" text-anchor="middle" font-size="16" fill="#42566a">793.7</text>
+<g class="band" data-index="-2" data-center-hz="793.7005259840997" data-first-bin="48" data-last-bin="53" data-mean-power="0.015334563558245794" data-max-power="0.10416859610918279" data-max-frame="9" data-max-time-s="0.077">
+<title>793.7 Hz | bins 48 to 53 | mean -18.14 dBFS | max -9.82 dBFS | frame 9 at 0.077 s</title>
+<rect x="323.7200" y="168" width="34.5600" height="468" fill="#ffffff" fill-opacity="0"/>
+<rect class="mean" x="323.7200" y="309.5176" width="34.5600" height="326.4824" fill="#4ccebe"/>
+<line class="maximum" x1="323.7200" x2="358.2800" y1="244.6165" y2="244.6165" stroke="#ffca7a" stroke-width="3.2"/>
+</g>
+<g class="band" data-index="-1" data-center-hz="890.8987181403393" data-first-bin="54" data-last-bin="60" data-mean-power="0.002151025183792411" data-max-power="0.13079098275071932" data-max-frame="226" data-max-time-s="1.162">
+<title>890.9 Hz | bins 54 to 60 | mean -26.67 dBFS | max -8.83 dBFS | frame 226 at 1.162 s</title>
+<rect x="371.7200" y="168" width="34.5600" height="468" fill="#ffffff" fill-opacity="0"/>
+<rect class="mean" x="371.7200" y="376.0537" width="34.5600" height="259.9463" fill="#4ccebe"/>
+<line class="maximum" x1="371.7200" x2="406.2800" y1="236.9069" y2="236.9069" stroke="#ffca7a" stroke-width="3.2"/>
+</g>
+<path d="M437.0000 168.0000 L437.0000 636.0000" fill="none" stroke="#d3ebf7" stroke-opacity="0.0900"/>
+<path d="M437.0000 636.0000 L437.0000 644.0000" fill="none" stroke="#42566a" stroke-opacity="1.0000"/>
+<text x="437.0000" y="669.0000" text-anchor="middle" font-size="16" fill="#42566a">1000</text>
+<g class="band" data-index="0" data-center-hz="1000" data-first-bin="61" data-last-bin="67" data-mean-power="0.003624309715598756" data-max-power="0.13118182662280245" data-max-frame="234" data-max-time-s="1.202">
+<title>1000 Hz | bins 61 to 67 | mean -24.41 dBFS | max -8.82 dBFS | frame 234 at 1.202 s</title>
+<rect x="419.7200" y="168" width="34.5600" height="468" fill="#ffffff" fill-opacity="0"/>
+<rect class="mean" x="419.7200" y="358.3804" width="34.5600" height="277.6196" fill="#4ccebe"/>
+<line class="maximum" x1="419.7200" x2="454.2800" y1="236.8059" y2="236.8059" stroke="#ffca7a" stroke-width="3.2"/>
+</g>
+<g class="band" data-index="1" data-center-hz="1122.462048309373" data-first-bin="68" data-last-bin="76" data-mean-power="0.0072909761009522945" data-max-power="0.1342541969419929" data-max-frame="243" data-max-time-s="1.247">
+<title>1122 Hz | bins 68 to 76 | mean -21.37 dBFS | max -8.72 dBFS | frame 243 at 1.247 s</title>
+<rect x="467.7200" y="168" width="34.5600" height="468" fill="#ffffff" fill-opacity="0"/>
+<rect class="mean" x="467.7200" y="334.7027" width="34.5600" height="301.2973" fill="#4ccebe"/>
+<line class="maximum" x1="467.7200" x2="502.2800" y1="236.0216" y2="236.0216" stroke="#ffca7a" stroke-width="3.2"/>
+</g>
+<path d="M533.0000 168.0000 L533.0000 636.0000" fill="none" stroke="#d3ebf7" stroke-opacity="0.0900"/>
+<path d="M533.0000 636.0000 L533.0000 644.0000" fill="none" stroke="#42566a" stroke-opacity="1.0000"/>
+<text x="533.0000" y="669.0000" text-anchor="middle" font-size="16" fill="#42566a">1260</text>
+<g class="band" data-index="2" data-center-hz="1259.9210498948732" data-first-bin="77" data-last-bin="85" data-mean-power="0.0072073219647786025" data-max-power="0.13435635286670253" data-max-frame="254" data-max-time-s="1.302">
+<title>1260 Hz | bins 77 to 85 | mean -21.42 dBFS | max -8.72 dBFS | frame 254 at 1.302 s</title>
+<rect x="515.7200" y="168" width="34.5600" height="468" fill="#ffffff" fill-opacity="0"/>
+<rect class="mean" x="515.7200" y="335.0936" width="34.5600" height="300.9064" fill="#4ccebe"/>
+<line class="maximum" x1="515.7200" x2="550.2800" y1="235.9959" y2="235.9959" stroke="#ffca7a" stroke-width="3.2"/>
+</g>
+<g class="band" data-index="3" data-center-hz="1414.213562373095" data-first-bin="86" data-last-bin="95" data-mean-power="0.0057117946072005755" data-max-power="0.1348002132267937" data-max-frame="265" data-max-time-s="1.357">
+<title>1414 Hz | bins 86 to 95 | mean -22.43 dBFS | max -8.70 dBFS | frame 265 at 1.357 s</title>
+<rect x="563.7200" y="168" width="34.5600" height="468" fill="#ffffff" fill-opacity="0"/>
+<rect class="mean" x="563.7200" y="342.9717" width="34.5600" height="293.0283" fill="#4ccebe"/>
+<line class="maximum" x1="563.7200" x2="598.2800" y1="235.8841" y2="235.8841" stroke="#ffca7a" stroke-width="3.2"/>
+</g>
+<path d="M629.0000 168.0000 L629.0000 636.0000" fill="none" stroke="#d3ebf7" stroke-opacity="0.0900"/>
+<path d="M629.0000 636.0000 L629.0000 644.0000" fill="none" stroke="#42566a" stroke-opacity="1.0000"/>
+<text x="629.0000" y="669.0000" text-anchor="middle" font-size="16" fill="#42566a">1587</text>
+<g class="band" data-index="4" data-center-hz="1587.4010519681995" data-first-bin="96" data-last-bin="107" data-mean-power="0.0015855581208039909" data-max-power="0.13512049619534372" data-max-frame="278" data-max-time-s="1.422">
+<title>1587 Hz | bins 96 to 107 | mean -28.00 dBFS | max -8.69 dBFS | frame 278 at 1.422 s</title>
+<rect x="611.7200" y="168" width="34.5600" height="468" fill="#ffffff" fill-opacity="0"/>
+<rect class="mean" x="611.7200" y="386.3858" width="34.5600" height="249.6142" fill="#4ccebe"/>
+<line class="maximum" x1="611.7200" x2="646.2800" y1="235.8037" y2="235.8037" stroke="#ffca7a" stroke-width="3.2"/>
+</g>
+<g class="band" data-index="5" data-center-hz="1781.7974362806785" data-first-bin="108" data-last-bin="120" data-mean-power="0.002283361175757075" data-max-power="0.13516656999402737" data-max-frame="293" data-max-time-s="1.497">
+<title>1782 Hz | bins 108 to 120 | mean -26.41 dBFS | max -8.69 dBFS | frame 293 at 1.497 s</title>
+<rect x="659.7200" y="168" width="34.5600" height="468" fill="#ffffff" fill-opacity="0"/>
+<rect class="mean" x="659.7200" y="374.0312" width="34.5600" height="261.9688" fill="#4ccebe"/>
+<line class="maximum" x1="659.7200" x2="694.2800" y1="235.7922" y2="235.7922" stroke="#ffca7a" stroke-width="3.2"/>
+</g>
+<path d="M725.0000 168.0000 L725.0000 636.0000" fill="none" stroke="#d3ebf7" stroke-opacity="0.0900"/>
+<path d="M725.0000 636.0000 L725.0000 644.0000" fill="none" stroke="#42566a" stroke-opacity="1.0000"/>
+<text x="725.0000" y="669.0000" text-anchor="middle" font-size="16" fill="#42566a">2000</text>
+<g class="band" data-index="6" data-center-hz="2000" data-first-bin="121" data-last-bin="135" data-mean-power="0.003695815414163719" data-max-power="0.1351912416413818" data-max-frame="310" data-max-time-s="1.582">
+<title>2000 Hz | bins 121 to 135 | mean -24.32 dBFS | max -8.69 dBFS | frame 310 at 1.582 s</title>
+<rect x="707.7200" y="168" width="34.5600" height="468" fill="#ffffff" fill-opacity="0"/>
+<rect class="mean" x="707.7200" y="357.7186" width="34.5600" height="278.2814" fill="#4ccebe"/>
+<line class="maximum" x1="707.7200" x2="742.2800" y1="235.7860" y2="235.7860" stroke="#ffca7a" stroke-width="3.2"/>
+</g>
+<g class="band" data-index="7" data-center-hz="2244.924096618746" data-first-bin="136" data-last-bin="152" data-mean-power="0.009462053004980948" data-max-power="0.135197713270874" data-max-frame="329" data-max-time-s="1.677">
+<title>2245 Hz | bins 136 to 152 | mean -20.24 dBFS | max -8.69 dBFS | frame 329 at 1.677 s</title>
+<rect x="755.7200" y="168" width="34.5600" height="468" fill="#ffffff" fill-opacity="0"/>
+<rect class="mean" x="755.7200" y="325.8731" width="34.5600" height="310.1269" fill="#4ccebe"/>
+<line class="maximum" x1="755.7200" x2="790.2800" y1="235.7844" y2="235.7844" stroke="#ffca7a" stroke-width="3.2"/>
+</g>
+<path d="M821.0000 168.0000 L821.0000 636.0000" fill="none" stroke="#d3ebf7" stroke-opacity="0.0900"/>
+<path d="M821.0000 636.0000 L821.0000 644.0000" fill="none" stroke="#42566a" stroke-opacity="1.0000"/>
+<text x="821.0000" y="669.0000" text-anchor="middle" font-size="16" fill="#42566a">2520</text>
+<g class="band" data-index="8" data-center-hz="2519.8420997897465" data-first-bin="153" data-last-bin="170" data-mean-power="0.005403705230317703" data-max-power="0.13519870542295617" data-max-frame="349" data-max-time-s="1.777">
+<title>2520 Hz | bins 153 to 170 | mean -22.67 dBFS | max -8.69 dBFS | frame 349 at 1.777 s</title>
+<rect x="803.7200" y="168" width="34.5600" height="468" fill="#ffffff" fill-opacity="0"/>
+<rect class="mean" x="803.7200" y="344.8501" width="34.5600" height="291.1499" fill="#4ccebe"/>
+<line class="maximum" x1="803.7200" x2="838.2800" y1="235.7841" y2="235.7841" stroke="#ffca7a" stroke-width="3.2"/>
+</g>
+<g class="band" data-index="9" data-center-hz="2828.42712474619" data-first-bin="171" data-last-bin="191" data-mean-power="0.0055579055469493184" data-max-power="0.1351996840534254" data-max-frame="372" data-max-time-s="1.892">
+<title>2828 Hz | bins 171 to 191 | mean -22.55 dBFS | max -8.69 dBFS | frame 372 at 1.892 s</title>
+<rect x="851.7200" y="168" width="34.5600" height="468" fill="#ffffff" fill-opacity="0"/>
+<rect class="mean" x="851.7200" y="343.8969" width="34.5600" height="292.1031" fill="#4ccebe"/>
+<line class="maximum" x1="851.7200" x2="886.2800" y1="235.7839" y2="235.7839" stroke="#ffca7a" stroke-width="3.2"/>
+</g>
+<path d="M917.0000 168.0000 L917.0000 636.0000" fill="none" stroke="#d3ebf7" stroke-opacity="0.0900"/>
+<path d="M917.0000 636.0000 L917.0000 644.0000" fill="none" stroke="#42566a" stroke-opacity="1.0000"/>
+<text x="917.0000" y="669.0000" text-anchor="middle" font-size="16" fill="#42566a">3175</text>
+<g class="band" data-index="10" data-center-hz="3174.802103936399" data-first-bin="192" data-last-bin="215" data-mean-power="0.004980857222308468" data-max-power="0.13520008863509309" data-max-frame="398" data-max-time-s="2.022">
+<title>3175 Hz | bins 192 to 215 | mean -23.03 dBFS | max -8.69 dBFS | frame 398 at 2.022 s</title>
+<rect x="899.7200" y="168" width="34.5600" height="468" fill="#ffffff" fill-opacity="0"/>
+<rect class="mean" x="899.7200" y="347.6103" width="34.5600" height="288.3897" fill="#4ccebe"/>
+<line class="maximum" x1="899.7200" x2="934.2800" y1="235.7838" y2="235.7838" stroke="#ffca7a" stroke-width="3.2"/>
+</g>
+<g class="band" data-index="11" data-center-hz="3563.594872561357" data-first-bin="216" data-last-bin="241" data-mean-power="0.005308623490910847" data-max-power="0.13520020131224045" data-max-frame="428" data-max-time-s="2.172">
+<title>3564 Hz | bins 216 to 241 | mean -22.75 dBFS | max -8.69 dBFS | frame 428 at 2.172 s</title>
+<rect x="947.7200" y="168" width="34.5600" height="468" fill="#ffffff" fill-opacity="0"/>
+<rect class="mean" x="947.7200" y="345.4514" width="34.5600" height="290.5486" fill="#4ccebe"/>
+<line class="maximum" x1="947.7200" x2="982.2800" y1="235.7838" y2="235.7838" stroke="#ffca7a" stroke-width="3.2"/>
+</g>
+<path d="M1013.0000 168.0000 L1013.0000 636.0000" fill="none" stroke="#d3ebf7" stroke-opacity="0.0900"/>
+<path d="M1013.0000 636.0000 L1013.0000 644.0000" fill="none" stroke="#42566a" stroke-opacity="1.0000"/>
+<text x="1013.0000" y="669.0000" text-anchor="middle" font-size="16" fill="#42566a">4000</text>
+<g class="band" data-index="12" data-center-hz="4000" data-first-bin="242" data-last-bin="271" data-mean-power="0.006531893583996285" data-max-power="0.2667269459296519" data-max-frame="458" data-max-time-s="2.322">
+<title>4000 Hz | bins 242 to 271 | mean -21.85 dBFS | max -5.74 dBFS | frame 458 at 2.322 s</title>
+<rect x="995.7200" y="168" width="34.5600" height="468" fill="#ffffff" fill-opacity="0"/>
+<rect class="mean" x="995.7200" y="338.4270" width="34.5600" height="297.5730" fill="#4ccebe"/>
+<line class="maximum" x1="995.7200" x2="1030.2800" y1="212.7668" y2="212.7668" stroke="#ffca7a" stroke-width="3.2"/>
+</g>
+<g class="band" data-index="13" data-center-hz="4489.848193237492" data-first-bin="272" data-last-bin="304" data-mean-power="0.006504347511911766" data-max-power="0.1352000685195636" data-max-frame="507" data-max-time-s="2.567">
+<title>4490 Hz | bins 272 to 304 | mean -21.87 dBFS | max -8.69 dBFS | frame 507 at 2.567 s</title>
+<rect x="1043.7200" y="168" width="34.5600" height="468" fill="#ffffff" fill-opacity="0"/>
+<rect class="mean" x="1043.7200" y="338.5701" width="34.5600" height="297.4299" fill="#4ccebe"/>
+<line class="maximum" x1="1043.7200" x2="1078.2800" y1="235.7838" y2="235.7838" stroke="#ffca7a" stroke-width="3.2"/>
+</g>
+<g class="band" data-index="14" data-center-hz="5039.684199579493" data-first-bin="305" data-last-bin="341" data-mean-power="0.006932931320800226" data-max-power="0.13520085318491515" data-max-frame="544" data-max-time-s="2.752">
+<title>5040 Hz | bins 305 to 341 | mean -21.59 dBFS | max -8.69 dBFS | frame 544 at 2.752 s</title>
+<rect x="1091.7200" y="168" width="34.5600" height="468" fill="#ffffff" fill-opacity="0"/>
+<rect class="mean" x="1091.7200" y="336.4085" width="34.5600" height="299.5915" fill="#4ccebe"/>
+<line class="maximum" x1="1091.7200" x2="1126.2800" y1="235.7836" y2="235.7836" stroke="#ffca7a" stroke-width="3.2"/>
+</g>
+<path d="M1157.0000 168.0000 L1157.0000 636.0000" fill="none" stroke="#d3ebf7" stroke-opacity="0.0900"/>
+<path d="M1157.0000 636.0000 L1157.0000 644.0000" fill="none" stroke="#42566a" stroke-opacity="1.0000"/>
+<text x="1157.0000" y="669.0000" text-anchor="middle" font-size="16" fill="#42566a">5657</text>
+<g class="band" data-index="15" data-center-hz="5656.85424949238" data-first-bin="342" data-last-bin="383" data-mean-power="0.007785383191615789" data-max-power="0.13520092928592614" data-max-frame="587" data-max-time-s="2.967">
+<title>5657 Hz | bins 342 to 383 | mean -21.09 dBFS | max -8.69 dBFS | frame 587 at 2.967 s</title>
+<rect x="1139.7200" y="168" width="34.5600" height="468" fill="#ffffff" fill-opacity="0"/>
+<rect class="mean" x="1139.7200" y="332.4802" width="34.5600" height="303.5198" fill="#4ccebe"/>
+<line class="maximum" x1="1139.7200" x2="1174.2800" y1="235.7836" y2="235.7836" stroke="#ffca7a" stroke-width="3.2"/>
+</g>
+<g class="band" data-index="16" data-center-hz="6349.604207872798" data-first-bin="384" data-last-bin="430" data-mean-power="0.00733801842779395" data-max-power="0.13520043223422984" data-max-frame="642" data-max-time-s="3.242">
+<title>6350 Hz | bins 384 to 430 | mean -21.34 dBFS | max -8.69 dBFS | frame 642 at 3.242 s</title>
+<rect x="1187.7200" y="168" width="34.5600" height="468" fill="#ffffff" fill-opacity="0"/>
+<rect class="mean" x="1187.7200" y="334.4849" width="34.5600" height="301.5151" fill="#4ccebe"/>
+<line class="maximum" x1="1187.7200" x2="1222.2800" y1="235.7837" y2="235.7837" stroke="#ffca7a" stroke-width="3.2"/>
+</g>
+<path d="M1253.0000 168.0000 L1253.0000 636.0000" fill="none" stroke="#d3ebf7" stroke-opacity="0.0900"/>
+<path d="M1253.0000 636.0000 L1253.0000 644.0000" fill="none" stroke="#42566a" stroke-opacity="1.0000"/>
+<text x="1253.0000" y="669.0000" text-anchor="middle" font-size="16" fill="#42566a">7127</text>
+<g class="band" data-index="17" data-center-hz="7127.189745122714" data-first-bin="431" data-last-bin="448" data-mean-power="0.0005199945530764148" data-max-power="0.08235545136707317" data-max-frame="670" data-max-time-s="3.382">
+<title>7127 Hz | bins 431 to 448 | mean -32.84 dBFS | max -10.84 dBFS | frame 670 at 3.382 s</title>
+<rect x="1235.7200" y="168" width="34.5600" height="468" fill="#ffffff" fill-opacity="0"/>
+<rect class="mean" x="1235.7200" y="424.1521" width="34.5600" height="211.8479" fill="#4ccebe"/>
+<line class="maximum" x1="1235.7200" x2="1270.2800" y1="252.5760" y2="252.5760" stroke="#ffca7a" stroke-width="3.2"/>
+</g>
+</g>
+<text x="701.0000" y="711.0000" text-anchor="middle" font-size="18" fill="#12273b" font-weight="bold">Band center (Hz)   /   6 bands per octave</text>
+<text x="125.0000" y="751.0000" text-anchor="start" font-size="15" fill="#42566a">Samples [0, 102400)</text>
+<text x="1277.0000" y="751.0000" text-anchor="end" font-size="15" fill="#42566a">24 bands   /   Bins 32 to 448</text>
+</g>
+</svg>

@@ -1,0 +1,33 @@
+{
+  "version": "1.81.0",
+  "sample_rate_hz": 16000,
+  "channel": "program",
+  "channel_weights": [1, 1, 1, 0, 1.41, 1.41],
+  "start_sample": 0,
+  "end_sample_exclusive": 51200,
+  "samples": 51200,
+  "history_rows": 32,
+  "unused_tail_samples": 0,
+  "momentary_blocks": 29,
+  "short_term_blocks": 3,
+  "absolute_gate_lufs": -70,
+  "absolute_blocks": 29,
+  "relative_gate_lufs": -20.83516626591269,
+  "effective_gate_lufs": -20.83516626591269,
+  "integrated_blocks": 29,
+  "integrated_lufs": -10.83516626591269,
+  "max_momentary_lufs": -10.835149253051672,
+  "max_short_term_lufs": -10.835149253051965,
+  "gain_plan": {
+    "target_lufs": -4,
+    "ceiling_dbtp": -1,
+    "input_peak_dbtp": -6.020599913279624,
+    "requested_gain_db": 6.83516626591269,
+    "peak_limit_db": 5.020599913279624,
+    "gain_db": 5.020599913279624,
+    "gain_linear": 1.7825018762674911,
+    "estimated_lufs": -5.814566352633066,
+    "estimated_peak_dbtp": -1,
+    "peak_limited": true
+  }
+}

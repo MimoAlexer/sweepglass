@@ -1,0 +1,2 @@
+frame,start_sample,reference_start_sample,time_s,reference_time_s,valid_samples,reference_rms,input_rms,difference_rms,difference_peak,peak_offset,level_change_db,signal_error_db,correlation,max_lag,lag_samples,lag_ms,lag_correlation,runner_up_abs
+0,524,512,0.04875,0.048,500,0.08147679001936153,0.03246932636296481,0.07357205178371173,0.40283203125,233,-7.9912126417656575,0.8864208540283446,1,32,0,0,1,0.43621399176954745

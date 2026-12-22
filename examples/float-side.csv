@@ -1,0 +1,2 @@
+frame,start_sample,time_s,bin,frequency_hz,amplitude,dbfs,rank
+0,0,0.0625,64,512,5.820766162873664e-11,-204.700396944773,1

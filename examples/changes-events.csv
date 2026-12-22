@@ -1,0 +1,2 @@
+event_id,first_frame,last_frame,active_frames,start_sample,end_sample_exclusive,start_s,end_s,duration_s,mean_band_power,peak_frame,peak_band_dbfs,peak_bin,peak_hz
+1,57,316,260,3872,20512,0.236328125,1.251953125,1.015625,0.11826835126605988,123,-9.02997529229419,16,512

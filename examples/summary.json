@@ -1,0 +1,48 @@
+{
+  "version": "1.81.0",
+  "sample_rate_hz": 16000,
+  "channel": "mix",
+  "selection": {
+    "start_sample": 0,
+    "end_sample_exclusive": 16000,
+    "samples": 16000
+  },
+  "stft": {
+    "window": "periodic_hann",
+    "fft": 1024,
+    "window_samples": 1024,
+    "hop": 256,
+    "frames": 59,
+    "bin_hz": 15.625,
+    "ignored_tail_samples": 128,
+    "padded_samples": 0
+  },
+  "signal": {
+    "minimum": -0.537689208984375,
+    "maximum": 0.537689208984375,
+    "dc_offset": 3.814697265625e-08,
+    "rms": 0.3736987205482118,
+    "rms_dbfs": -8.549567781289438,
+    "ac_rms": 0.37369872054820985,
+    "peak": 0.537689208984375,
+    "peak_dbfs": -5.389373587941968,
+    "peak_sample": 723,
+    "zero_samples": 1279,
+    "crest_db": 3.1601941933474693
+  },
+  "band": {
+    "first_bin": 0,
+    "last_bin": 512,
+    "mean_power": 0.14747682691031894,
+    "rms": 0.38402711741531864,
+    "rms_dbfs": -8.312762151814892,
+    "centroid_hz": 1049.9983372941945,
+    "bandwidth_hz": 600.0676415795302,
+    "rolloff_hz": 2250,
+    "flatness": 4.1497591132870774e-10
+  },
+  "peaks": [
+    {"rank": 1, "bin": 48, "frequency_hz": 750, "rms_amplitude": 0.48435462519902234, "dbfs": -6.296730974852739, "max_amplitude": 0.5000046306405959, "max_frame": 3, "max_time_s": 0.08},
+    {"rank": 2, "bin": 144, "frequency_hz": 2250, "rms_amplitude": 0.24217647487615512, "dbfs": -12.317360933825432, "max_amplitude": 0.250001430244134, "max_frame": 3, "max_time_s": 0.08}
+  ]
+}

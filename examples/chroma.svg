@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="840" viewBox="0 0 1440 840" role="img" aria-labelledby="title description">
+<title id="title">Chromagram</title>
+<desc id="description">Pitch class RMS in dBFS. Time increases to the right. C is at the bottom and B is at the top. 481 frames and 12 pitch classes.</desc>
+<defs><linearGradient id="levels" data-floor-db="-34" data-ceiling-db="-10" x1="0" y1="1" x2="0" y2="0">
+<stop offset="0" stop-color="rgb(7,12,29)"/>
+<stop offset="0.125" stop-color="rgb(22,31,68)"/>
+<stop offset="0.25" stop-color="rgb(42,57,111)"/>
+<stop offset="0.375" stop-color="rgb(48,87,143)"/>
+<stop offset="0.5" stop-color="rgb(34,125,157)"/>
+<stop offset="0.625" stop-color="rgb(36,164,157)"/>
+<stop offset="0.75" stop-color="rgb(108,200,150)"/>
+<stop offset="0.875" stop-color="rgb(232,222,125)"/>
+<stop offset="1" stop-color="rgb(255,249,211)"/>
+</linearGradient></defs>
+<rect width="1440" height="840" fill="#f6f8fa"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="125" y="53" text-anchor="start" font-size="32" fill="#12273b" font-weight="bold">Chromagram</text>
+<text x="125" y="88" text-anchor="start" font-size="18" fill="#42566a">8192 Hz   /   16-bit PCM   /   mono   /   FFT 4096   /   Window 2048   /   Hop 64 samples</text>
+<text x="1277" y="50" text-anchor="end" font-size="17" fill="#07685e" font-weight="bold">SWEEPGLASS</text>
+<text x="1277" y="88" text-anchor="end" font-size="18" fill="#42566a">481 frames  ×  12 classes</text>
+<text x="125" y="135" text-anchor="start" font-size="16" fill="#12273b" font-weight="bold">Pitch class   /   RMS   /   A4 = 440 Hz</text>
+<text x="1315" y="135" text-anchor="start" font-size="16" fill="#12273b" font-weight="bold">dBFS</text>
+<image x="125" y="150" width="1152" height="552" preserveAspectRatio="none" image-rendering="optimizeSpeed" style="image-rendering:pixelated" xlink:href="data:image/png;base64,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"/>
+<path d="M126.197505 150 L126.197505 702" fill="none" stroke="#e0eeff" stroke-opacity="0.13"/>
+<path d="M126.197505 702 L126.197505 709" fill="none" stroke="#42566a" stroke-opacity="1"/>
+<text x="126.197505" y="734" text-anchor="middle" font-size="16" fill="#42566a">0.125</text>
+<path d="M317.798337 150 L317.798337 702" fill="none" stroke="#e0eeff" stroke-opacity="0.13"/>
+<path d="M317.798337 702 L317.798337 709" fill="none" stroke="#42566a" stroke-opacity="1"/>
+<text x="317.798337" y="734" text-anchor="middle" font-size="16" fill="#42566a">0.75</text>
+<path d="M509.399168 150 L509.399168 702" fill="none" stroke="#e0eeff" stroke-opacity="0.13"/>
+<path d="M509.399168 702 L509.399168 709" fill="none" stroke="#42566a" stroke-opacity="1"/>
+<text x="509.399168" y="734" text-anchor="middle" font-size="16" fill="#42566a">1.375</text>
+<path d="M701 150 L701 702" fill="none" stroke="#e0eeff" stroke-opacity="0.13"/>
+<path d="M701 702 L701 709" fill="none" stroke="#42566a" stroke-opacity="1"/>
+<text x="701" y="734" text-anchor="middle" font-size="16" fill="#42566a">2</text>
+<path d="M892.600832 150 L892.600832 702" fill="none" stroke="#e0eeff" stroke-opacity="0.13"/>
+<path d="M892.600832 702 L892.600832 709" fill="none" stroke="#42566a" stroke-opacity="1"/>
+<text x="892.600832" y="734" text-anchor="middle" font-size="16" fill="#42566a">2.625</text>
+<path d="M1084.20166 150 L1084.20166 702" fill="none" stroke="#e0eeff" stroke-opacity="0.13"/>
+<path d="M1084.20166 702 L1084.20166 709" fill="none" stroke="#42566a" stroke-opacity="1"/>
+<text x="1084.20166" y="734" text-anchor="middle" font-size="16" fill="#42566a">3.25</text>
+<path d="M1275.80249 150 L1275.80249 702" fill="none" stroke="#e0eeff" stroke-opacity="0.13"/>
+<path d="M1275.80249 702 L1275.80249 709" fill="none" stroke="#42566a" stroke-opacity="1"/>
+<text x="1275.80249" y="734" text-anchor="middle" font-size="16" fill="#42566a">3.875</text>
+<g data-class="0">
+<path d="M118 679 L125 679" fill="none" stroke="#42566a" stroke-opacity="1"/>
+<text x="110" y="684" text-anchor="end" font-size="16" fill="#12273b" font-weight="bold">C</text>
+</g>
+<g data-class="1">
+<path d="M125 656 L1277 656" fill="none" stroke="#e0eeff" stroke-opacity="0.2"/>
+<path d="M118 633 L125 633" fill="none" stroke="#42566a" stroke-opacity="1"/>
+<text x="110" y="638" text-anchor="end" font-size="16" fill="#12273b" font-weight="bold">C#</text>
+</g>
+<g data-class="2">
+<path d="M125 610 L1277 610" fill="none" stroke="#e0eeff" stroke-opacity="0.2"/>
+<path d="M118 587 L125 587" fill="none" stroke="#42566a" stroke-opacity="1"/>
+<text x="110" y="592" text-anchor="end" font-size="16" fill="#12273b" font-weight="bold">D</text>
+</g>
+<g data-class="3">
+<path d="M125 564 L1277 564" fill="none" stroke="#e0eeff" stroke-opacity="0.2"/>
+<path d="M118 541 L125 541" fill="none" stroke="#42566a" stroke-opacity="1"/>
+<text x="110" y="546" text-anchor="end" font-size="16" fill="#12273b" font-weight="bold">D#</text>
+</g>
+<g data-class="4">
+<path d="M125 518 L1277 518" fill="none" stroke="#e0eeff" stroke-opacity="0.2"/>
+<path d="M118 495 L125 495" fill="none" stroke="#42566a" stroke-opacity="1"/>
+<text x="110" y="500" text-anchor="end" font-size="16" fill="#12273b" font-weight="bold">E</text>
+</g>
+<g data-class="5">
+<path d="M125 472 L1277 472" fill="none" stroke="#e0eeff" stroke-opacity="0.2"/>
+<path d="M118 449 L125 449" fill="none" stroke="#42566a" stroke-opacity="1"/>
+<text x="110" y="454" text-anchor="end" font-size="16" fill="#12273b" font-weight="bold">F</text>
+</g>
+<g data-class="6">
+<path d="M125 426 L1277 426" fill="none" stroke="#e0eeff" stroke-opacity="0.2"/>
+<path d="M118 403 L125 403" fill="none" stroke="#42566a" stroke-opacity="1"/>
+<text x="110" y="408" text-anchor="end" font-size="16" fill="#12273b" font-weight="bold">F#</text>
+</g>
+<g data-class="7">
+<path d="M125 380 L1277 380" fill="none" stroke="#e0eeff" stroke-opacity="0.2"/>
+<path d="M118 357 L125 357" fill="none" stroke="#42566a" stroke-opacity="1"/>
+<text x="110" y="362" text-anchor="end" font-size="16" fill="#12273b" font-weight="bold">G</text>
+</g>
+<g data-class="8">
+<path d="M125 334 L1277 334" fill="none" stroke="#e0eeff" stroke-opacity="0.2"/>
+<path d="M118 311 L125 311" fill="none" stroke="#42566a" stroke-opacity="1"/>
+<text x="110" y="316" text-anchor="end" font-size="16" fill="#12273b" font-weight="bold">G#</text>
+</g>
+<g data-class="9">
+<path d="M125 288 L1277 288" fill="none" stroke="#e0eeff" stroke-opacity="0.2"/>
+<path d="M118 265 L125 265" fill="none" stroke="#42566a" stroke-opacity="1"/>
+<text x="110" y="270" text-anchor="end" font-size="16" fill="#12273b" font-weight="bold">A</text>
+</g>
+<g data-class="10">
+<path d="M125 242 L1277 242" fill="none" stroke="#e0eeff" stroke-opacity="0.2"/>
+<path d="M118 219 L125 219" fill="none" stroke="#42566a" stroke-opacity="1"/>
+<text x="110" y="224" text-anchor="end" font-size="16" fill="#12273b" font-weight="bold">A#</text>
+</g>
+<g data-class="11">
+<path d="M125 196 L1277 196" fill="none" stroke="#e0eeff" stroke-opacity="0.2"/>
+<path d="M118 173 L125 173" fill="none" stroke="#42566a" stroke-opacity="1"/>
+<text x="110" y="178" text-anchor="end" font-size="16" fill="#12273b" font-weight="bold">B</text>
+</g>
+<text x="701" y="775" text-anchor="middle" font-size="18" fill="#12273b" font-weight="bold">Time (s)</text>
+<rect x="1315" y="150" width="18" height="552" fill="url(#levels)"/>
+<path d="M1333 150 L1340 150" fill="none" stroke="#42566a" stroke-opacity="1"/>
+<text x="1347" y="155" text-anchor="start" font-size="15" fill="#42566a">-10</text>
+<path d="M1333 242 L1340 242" fill="none" stroke="#42566a" stroke-opacity="1"/>
+<text x="1347" y="247" text-anchor="start" font-size="15" fill="#42566a">-14</text>
+<path d="M1333 334 L1340 334" fill="none" stroke="#42566a" stroke-opacity="1"/>
+<text x="1347" y="339" text-anchor="start" font-size="15" fill="#42566a">-18</text>
+<path d="M1333 426 L1340 426" fill="none" stroke="#42566a" stroke-opacity="1"/>
+<text x="1347" y="431" text-anchor="start" font-size="15" fill="#42566a">-22</text>
+<path d="M1333 518 L1340 518" fill="none" stroke="#42566a" stroke-opacity="1"/>
+<text x="1347" y="523" text-anchor="start" font-size="15" fill="#42566a">-26</text>
+<path d="M1333 610 L1340 610" fill="none" stroke="#42566a" stroke-opacity="1"/>
+<text x="1347" y="615" text-anchor="start" font-size="15" fill="#42566a">-30</text>
+<path d="M1333 702 L1340 702" fill="none" stroke="#42566a" stroke-opacity="1"/>
+<text x="1347" y="707" text-anchor="start" font-size="15" fill="#42566a">-34</text>
+</g>
+</svg>
